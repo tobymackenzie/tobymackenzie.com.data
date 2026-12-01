@@ -9,13 +9,13 @@ I am Toby Mackenzie of Northeast [Ohio](/content/ohio.md).  I:
 - currently live and work in [Akron](/content/akron.md)
 - work on websites for a living, as a <abbr title="Linux Apache MySQL PHP HTML CSS JS">LAMP-stack</abbr> developer
 - am introverted / quiet / shy
-- like computers, music, hiking / nature, gardening, shows / movies / books, old video games, &c
+- like [computers](/content/computers.md), [music](/content/music.md), hiking / [nature](/content/nature.md), [gardening](/content/garden.md), [shows](/content/tv.md) / [movies](/content/movies.md) / [books](/content/books.md), old [video games](/content/video-games.md), &c
 - value freedom of expression, autonomy, equalization of power, environmental preservation, sharing of knowledge and effort to better all, &c
 
 Places
 ------
 
-I have lived in Northeast Ohio my whole life.  I currently live in a house in Northwest Akron.
+I have lived in Northeast [Ohio](/content/ohio.md) my whole life.  I currently live in a house in Northwest [Akron](/content/akron.md).
 
 Previous places have included [Cleveland](/content/cleveland.md), Lakewood, Peninsula, [Kent](/content/kent.md), Ravenna, Cuyahoga Falls, and Akron.  Accommodations have included houses, dorms, an apartment, and a mobile home.
 

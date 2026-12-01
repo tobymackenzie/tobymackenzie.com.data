@@ -5,7 +5,7 @@ Home
 
 Hello there, web surfer.  I am Toby Mackenzie of Northeast Ohio, USA.  Welcome to my little stop on the information superhighway.  I hope you enjoy your visit.
 
-I currently live in Akron, working as a <abbr title="Linux Apache MySQL PHP HTML CSS JS">LAMP-stack</abbr> [web developer](/content/web-dev.md).  I am quiet.  I like computers, music, nature, &c.
+I currently live in Akron, working as a <abbr title="Linux Apache MySQL PHP HTML CSS JS">LAMP-stack</abbr> [web developer](/content/web-dev.md).  I am quiet.  I like [computers](/content/computers.md), [music](/content/music.md), [nature](/content/nature.md), &c.
 
 [More about me >](/content/about.md)
 
@@ -31,10 +31,10 @@ Shout-outs
 ----------
 
 - my family, friends, and co-workers
-- tea
-- dogs: mans best friend
-- nature, [Summit Metroparks](https://www.summitmetroparks.org/) and [CVNP](https://www.nps.gov/cuva/index.htm)
-- sci-fi and other fiction: Phillip K. Dick, The Expanse, The Office, [Columbo](https://smile.amazon.com/gp/product/B07B64Z7HQ/ref=ppx_yo_dt_b_asin_title_o07_s01?ie=UTF8&psc=1), …
+- [tea](/content/tea.md)
+- [dogs](/content/dogs.md): mans best friend
+- [nature](/content/nature.md), [Summit Metroparks](https://www.summitmetroparks.org/) and [CVNP](https://www.nps.gov/cuva/index.htm)
+- [sci-fi](/content/sci-fi.md) and other [fiction](/content/stories.md): Phillip K. Dick, The Expanse, The Office, [Columbo](https://smile.amazon.com/gp/product/B07B64Z7HQ/ref=ppx_yo_dt_b_asin_title_o07_s01?ie=UTF8&psc=1), …
 - Cleveland / Ohio sportsball: Cavaliers, Guardians, Browns?, Blue Jackets
 - [StarLabs StarLite](https://us.starlabs.systems/pages/starlite): Linux first convertible tablet with good specs, reasonable price, user replaceable parts (planned), Coreboot.  Also interested in their [Byte mini PC](https://us.starlabs.systems/pages/byte).
 - [Bangle.js 2 smartwatch](https://shop.espruino.com/banglejs2): hackable, open source

@@ -12,16 +12,16 @@ Technologies
 
 I frequently am working in/with:
 
-- [PHP](https://www.php.net/)
+- [PHP](/content/php.md)
 - [Symfony](https://symfony.com/)
 - [MySQL](https://www.mysql.com/)
 - [Ubuntu](https://ubuntu.com/) / [CentOS](https://www.centos.org/) [Linux](https://en.wikipedia.org/wiki/Linux) servers
 - [Bash](https://www.gnu.org/software/bash/) scripting
 - [Git](https://git-scm.com/)
 - [Apache](https://www.apache.org/)
-- [HTML](https://www.w3.org/TR/html5/)
-- [CSS](https://www.w3.org/TR/CSS/)
-- [JavaScript](https://webplatform.github.io/docs/javascript/)
+- [HTML](/content/html.md)
+- [CSS](/content/css.md)
+- [JavaScript](/content/js.md)
 - [jQuery](https://jquery.com)
 - [SASS](https://sass-lang.com)
 - [Require.js](https://requirejs.org/)
