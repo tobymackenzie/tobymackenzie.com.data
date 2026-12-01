@@ -2,7 +2,7 @@ I like watching TV shows.  I have watched a great many of them throughout my lif
 
 - The Expanse
 - The Office
-- Columbo
+- [Columbo](/content/columbo.md)
 - Resident Alien
 - The Marvelous Mrs. Maisel
 - Stranger Things
