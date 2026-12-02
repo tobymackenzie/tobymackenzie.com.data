@@ -7,3 +7,5 @@ He was apparently introduced as a sort of compromise sidekick by creators who di
 Dog was, from what I could find, originally played by Henry, a rescued dog.  Henry died during the series run, though, at some unknown point, and was replaced by one or more other, similar looking dogs of unknown name.
 
 Dog is probably my favorite fictional dog.  If I get my own dog, I hope to get a basset hound and name it Dog, in honor of Dog and his famous owner.
+
+> He seems to be scraping bottom.
