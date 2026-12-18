@@ -1,5 +1,5 @@
 ---
-categories: [et-cetera, ideas, ideas]
+categories: [toby]
 date: 2016-04-05T08:29:01-05:00
 guid: 'https://www.tobymackenzie.com/blog/?p=1051'
 id: 1051

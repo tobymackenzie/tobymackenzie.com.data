@@ -6,7 +6,9 @@
 about-me: about
 about-toby: about
 bilbo: bilbo-dog
+#-!! these blog redirects don't actually work
 blog/2004/03/31/waste-recycling-2: blog/2004/03/31/waste-recycling
+blog/category/et-cetera: blog/category/toby
 cogneato: web-dev
 colophon: site
 commandments: ten-commandments
